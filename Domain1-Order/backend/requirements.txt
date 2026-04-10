@@ -1,0 +1,12 @@
+fastapi
+uvicorn
+pymongo[srv]
+google-generativeai
+python-dotenv
+python-jose[cryptography]
+passlib[bcrypt]
+pydantic
+email-validator
+python-multipart
+argon2-cffi>=23.1.0
+websockets>=12.0
